@@ -1,1 +1,1 @@
-Welcome to the emotions_analyzer wiki!
+Welcome to the Tonalyzer wiki!
